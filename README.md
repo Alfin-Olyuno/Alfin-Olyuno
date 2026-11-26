@@ -1,6 +1,6 @@
 <div align="center">
 
-# Halo, saya Alfin 👋
+# Halo, saya PINZZ 👋
 
 Pengembang **Olyuno**, pemutar musik Android dengan lirik tersinkron dan asisten AI.
 
