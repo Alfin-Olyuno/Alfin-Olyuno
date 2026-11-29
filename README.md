@@ -1,6 +1,6 @@
 <div align="center">
 
-# Alfin
+# PINZZ
 
 Pengembang **Olyuno**, pemutar musik Android dengan lirik tersinkron dan asisten AI.
 
@@ -33,7 +33,7 @@ Punya saran atau menemukan bug di Olyuno? Buka [Issues di repositori Olyuno](htt
 
 <div align="center">
 
-# Alfin
+# pinzz
 
 Developer of **Olyuno**, an Android music player with synced lyrics and an AI assistant.
 
